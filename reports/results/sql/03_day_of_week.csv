@@ -1,0 +1,15 @@
+day_of_week,day_night,games,att_vs_team_avg
+Sat,N,2701,1.204
+Sat,D,2083,1.151
+Fri,D,272,1.13
+Sun,D,4397,1.089
+Fri,N,4341,1.076
+Mon,D,454,1.068
+Sun,N,320,1.048
+Thu,D,1197,0.958
+Tue,D,168,0.943
+Thu,N,1753,0.907
+Wed,D,1468,0.896
+Wed,N,2932,0.877
+Tue,N,4236,0.876
+Mon,N,2652,0.847

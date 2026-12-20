@@ -1,0 +1,11 @@
+{
+  "max_r_hat": 1.0092727249408513,
+  "min_ess_bulk": 510.6881238793465,
+  "min_ess_tail": 774.6915155552961,
+  "divergences": 0,
+  "draws": 1000,
+  "chains": 4,
+  "censored": false,
+  "n_censored": 0,
+  "test_90pct_interval_coverage": 0.8783167495854063
+}

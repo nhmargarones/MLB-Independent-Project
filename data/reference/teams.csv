@@ -1,0 +1,33 @@
+team_id,franchise_id,team_name,city,league,division,metro_pop_millions,shared_market
+ANA,LAA,Los Angeles Angels,Anaheim,AL,AL West,13.2,1
+ARI,ARI,Arizona Diamondbacks,Phoenix,NL,NL West,4.85,0
+ATH,ATH,Athletics,Sacramento,AL,AL West,2.42,0
+ATL,ATL,Atlanta Braves,Atlanta,NL,NL East,6.09,0
+BAL,BAL,Baltimore Orioles,Baltimore,AL,AL East,2.84,0
+BOS,BOS,Boston Red Sox,Boston,AL,AL East,4.94,0
+CHA,CWS,Chicago White Sox,Chicago,AL,AL Central,9.62,1
+CHN,CHC,Chicago Cubs,Chicago,NL,NL Central,9.62,1
+CIN,CIN,Cincinnati Reds,Cincinnati,NL,NL Central,2.26,0
+CLE,CLE,Cleveland Guardians,Cleveland,AL,AL Central,2.09,0
+COL,COL,Colorado Rockies,Denver,NL,NL West,2.96,0
+DET,DET,Detroit Tigers,Detroit,AL,AL Central,4.39,0
+FLO,MIA,Florida Marlins,Miami,NL,NL East,6.14,0
+HOU,HOU,Houston Astros,Houston,AL,AL West,7.12,0
+KCA,KC,Kansas City Royals,Kansas City,AL,AL Central,2.19,0
+LAN,LAD,Los Angeles Dodgers,Los Angeles,NL,NL West,13.2,1
+MIA,MIA,Miami Marlins,Miami,NL,NL East,6.14,0
+MIL,MIL,Milwaukee Brewers,Milwaukee,NL,NL Central,1.57,0
+MIN,MIN,Minnesota Twins,Minneapolis,AL,AL Central,3.69,0
+NYA,NYY,New York Yankees,New York,AL,AL East,20.1,1
+NYN,NYM,New York Mets,New York,NL,NL East,20.1,1
+OAK,ATH,Oakland Athletics,Oakland,AL,AL West,4.75,1
+PHI,PHI,Philadelphia Phillies,Philadelphia,NL,NL East,6.25,0
+PIT,PIT,Pittsburgh Pirates,Pittsburgh,NL,NL Central,2.37,0
+SDN,SD,San Diego Padres,San Diego,NL,NL West,3.30,0
+SEA,SEA,Seattle Mariners,Seattle,AL,AL West,4.02,0
+SFN,SF,San Francisco Giants,San Francisco,NL,NL West,4.75,1
+SLN,STL,St. Louis Cardinals,St. Louis,NL,NL Central,2.82,0
+TBA,TB,Tampa Bay Rays,Tampa/St. Petersburg,AL,AL East,3.18,0
+TEX,TEX,Texas Rangers,Arlington,AL,AL West,7.64,0
+TOR,TOR,Toronto Blue Jays,Toronto,AL,AL East,6.20,0
+WAS,WSH,Washington Nationals,Washington,NL,NL East,6.39,0

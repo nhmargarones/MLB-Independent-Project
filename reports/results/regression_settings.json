@@ -1,0 +1,12 @@
+{
+  "ridge_alpha": 10,
+  "gbm_params": {
+    "max_iter": 600,
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 40
+  },
+  "ols_r2_train": 0.7055660322410178,
+  "n_train": 24150,
+  "n_test": 4824
+}

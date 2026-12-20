@@ -1,0 +1,90 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:         log_attendance   R-squared:                       0.706
+Model:                            OLS   Adj. R-squared:                  0.705
+Method:                 Least Squares   F-statistic:                     74.42
+Date:                Sun, 20 Dec 2026   Prob (F-statistic):          2.25e-150
+Time:                        22:07:32   Log-Likelihood:                 1742.9
+No. Observations:               24150   AIC:                            -3356.
+Df Residuals:                   24085   BIC:                            -2830.
+Df Model:                          64                                         
+Covariance Type:              cluster                                         
+===========================================================================================================
+                                              coef    std err          z      P>|z|      [0.025      0.975]
+-----------------------------------------------------------------------------------------------------------
+Intercept                                  12.0403      2.478      4.858      0.000       7.183      16.898
+C(day_of_week, Treatment('Wed'))[T.Fri]     0.1992      0.009     22.961      0.000       0.182       0.216
+C(day_of_week, Treatment('Wed'))[T.Mon]    -0.0249      0.005     -5.049      0.000      -0.035      -0.015
+C(day_of_week, Treatment('Wed'))[T.Sat]     0.3022      0.010     28.940      0.000       0.282       0.323
+C(day_of_week, Treatment('Wed'))[T.Sun]     0.2078      0.008     25.983      0.000       0.192       0.223
+C(day_of_week, Treatment('Wed'))[T.Thu]     0.0245      0.005      4.989      0.000       0.015       0.034
+C(day_of_week, Treatment('Wed'))[T.Tue]    -0.0086      0.004     -2.073      0.038      -0.017      -0.000
+C(month)[T.5]                               0.0739      0.008      8.955      0.000       0.058       0.090
+C(month)[T.6]                               0.1570      0.011     14.802      0.000       0.136       0.178
+C(month)[T.7]                               0.2028      0.012     16.284      0.000       0.178       0.227
+C(month)[T.8]                               0.1493      0.016      9.197      0.000       0.117       0.181
+C(month)[T.9]                               0.0935      0.017      5.368      0.000       0.059       0.128
+C(home_franchise)[T.ATH]                   -0.4108      0.069     -5.934      0.000      -0.546      -0.275
+C(home_franchise)[T.ATL]                    0.0533      0.052      1.027      0.305      -0.048       0.155
+C(home_franchise)[T.BAL]                   -0.1037      0.031     -3.298      0.001      -0.165      -0.042
+C(home_franchise)[T.BOS]                    0.2048      0.064      3.193      0.001       0.079       0.331
+C(home_franchise)[T.CHC]                    0.3144      0.051      6.117      0.000       0.214       0.415
+C(home_franchise)[T.CIN]                   -0.0380      0.047     -0.807      0.419      -0.130       0.054
+C(home_franchise)[T.CLE]                   -0.3909      0.071     -5.474      0.000      -0.531      -0.251
+C(home_franchise)[T.COL]                    0.3610      0.025     14.299      0.000       0.312       0.411
+C(home_franchise)[T.CWS]                   -0.1491      0.052     -2.870      0.004      -0.251      -0.047
+C(home_franchise)[T.DET]                    0.0682      0.053      1.278      0.201      -0.036       0.173
+C(home_franchise)[T.HOU]                    0.0393      0.050      0.788      0.431      -0.058       0.137
+C(home_franchise)[T.KC]                    -0.1375      0.072     -1.911      0.056      -0.278       0.004
+C(home_franchise)[T.LAA]                    0.3538      0.035     10.197      0.000       0.286       0.422
+C(home_franchise)[T.LAD]                    0.4833      0.043     11.141      0.000       0.398       0.568
+C(home_franchise)[T.MIA]                   -0.4548      0.103     -4.433      0.000      -0.656      -0.254
+C(home_franchise)[T.MIL]                    0.1663      0.041      4.093      0.000       0.087       0.246
+C(home_franchise)[T.MIN]                    0.0612      0.072      0.848      0.397      -0.080       0.203
+C(home_franchise)[T.NYM]                    0.1290      0.045      2.855      0.004       0.040       0.218
+C(home_franchise)[T.NYY]                    0.3481      0.026     13.401      0.000       0.297       0.399
+C(home_franchise)[T.PHI]                    0.1937      0.055      3.504      0.000       0.085       0.302
+C(home_franchise)[T.PIT]                   -0.1821      0.066     -2.777      0.005      -0.311      -0.054
+C(home_franchise)[T.SD]                     0.1737      0.070      2.497      0.013       0.037       0.310
+C(home_franchise)[T.SEA]                   -0.0164      0.039     -0.419      0.676      -0.093       0.060
+C(home_franchise)[T.SF]                     0.3487      0.058      6.026      0.000       0.235       0.462
+C(home_franchise)[T.STL]                    0.3761      0.037     10.036      0.000       0.303       0.450
+C(home_franchise)[T.TB]                    -0.7059      0.111     -6.346      0.000      -0.924      -0.488
+C(home_franchise)[T.TEX]                    0.1965      0.028      6.948      0.000       0.141       0.252
+C(home_franchise)[T.TOR]                    0.1790      0.049      3.687      0.000       0.084       0.274
+C(home_franchise)[T.WSH]                    0.0602      0.054      1.124      0.261      -0.045       0.165
+C(season_for_effect)[T.2013]               -0.0074      0.027     -0.279      0.781      -0.060       0.045
+C(season_for_effect)[T.2014]               -0.0029      0.028     -0.106      0.916      -0.057       0.051
+C(season_for_effect)[T.2015]               -0.0017      0.029     -0.059      0.953      -0.058       0.055
+C(season_for_effect)[T.2016]               -0.0128      0.028     -0.459      0.646      -0.067       0.042
+C(season_for_effect)[T.2017]               -0.0256      0.029     -0.894      0.371      -0.082       0.031
+C(season_for_effect)[T.2018]               -0.0963      0.031     -3.100      0.002      -0.157      -0.035
+C(season_for_effect)[T.2019]               -0.1091      0.029     -3.733      0.000      -0.166      -0.052
+C(season_for_effect)[T.2022]               -0.1860      0.038     -4.937      0.000      -0.260      -0.112
+C(season_for_effect)[T.2023]               -0.0927      0.033     -2.794      0.005      -0.158      -0.028
+home_win_pct_10                             0.1003      0.015      6.759      0.000       0.071       0.129
+home_prev_win_pct_10                        0.0893      0.011      7.814      0.000       0.067       0.112
+home_last10_win_pct_10                     -0.0033      0.002     -2.171      0.030      -0.006      -0.000
+home_gb_pre                                -0.0015      0.001     -1.281      0.200      -0.004       0.001
+home_in_race_late                           0.0303      0.016      1.904      0.057      -0.001       0.062
+home_out_of_race_late                      -0.0186      0.017     -1.121      0.262      -0.051       0.014
+away_win_pct_10                             0.0244      0.003      9.053      0.000       0.019       0.030
+away_prev_road_draw_10                      0.0689      0.004     16.459      0.000       0.061       0.077
+is_rival                                    0.0200      0.004      5.305      0.000       0.013       0.027
+is_interleague                              0.0717      0.006     12.884      0.000       0.061       0.083
+is_night                                   -0.0194      0.006     -3.481      0.000      -0.030      -0.008
+is_home_opener                              0.5767      0.020     28.935      0.000       0.538       0.616
+is_doubleheader                            -0.0698      0.013     -5.258      0.000      -0.096      -0.044
+log_capacity                               -0.2911      0.228     -1.275      0.202      -0.739       0.156
+new_park                                    0.2746      0.095      2.878      0.004       0.088       0.462
+==============================================================================
+Omnibus:                      882.521   Durbin-Watson:                   1.932
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):             1892.110
+Skew:                          -0.241   Prob(JB):                         0.00
+Kurtosis:                       4.284   Cond. No.                     6.04e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are robust to cluster correlation (CRV1)
+[2] The condition number is large, 6.04e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
