@@ -1,0 +1,38 @@
+park_id,park_name,city,opened,first_season,last_season,capacity
+ANA01,Angel Stadium,Anaheim,1966,2012,2025,45517
+ARL02,Globe Life Park in Arlington,Arlington,1994,2012,2019,48114
+ARL03,Globe Life Field,Arlington,2020,2020,2025,40300
+ATL02,Turner Field,Atlanta,1996,2012,2016,49586
+ATL03,Truist Park,Atlanta,2017,2017,2025,41084
+BAL12,Oriole Park at Camden Yards,Baltimore,1992,2012,2025,45971
+BOS07,Fenway Park,Boston,1912,2012,2025,37755
+CHI11,Wrigley Field,Chicago,1914,2012,2025,41649
+CHI12,Rate Field,Chicago,1991,2012,2025,40615
+CIN09,Great American Ball Park,Cincinnati,2003,2012,2025,42319
+CLE08,Progressive Field,Cleveland,1994,2012,2014,42404
+CLE08,Progressive Field,Cleveland,1994,2015,2025,34830
+DEN02,Coors Field,Denver,1995,2012,2025,50144
+DET05,Comerica Park,Detroit,2000,2012,2025,41083
+HOU03,Daikin Park (Minute Maid Park),Houston,2000,2012,2025,41168
+KAN06,Kauffman Stadium,Kansas City,1973,2012,2025,37903
+LOS03,Dodger Stadium,Los Angeles,1962,2012,2025,56000
+MIA02,loanDepot park,Miami,2012,2012,2025,36742
+MIL06,American Family Field,Milwaukee,2001,2012,2025,41900
+MIN04,Target Field,Minneapolis,2010,2012,2025,38544
+NYC20,Citi Field,New York,2009,2012,2025,41922
+NYC21,Yankee Stadium,New York,2009,2012,2025,46537
+OAK01,Oakland Coliseum,Oakland,1966,2012,2024,46847
+PHI13,Citizens Bank Park,Philadelphia,2004,2012,2025,42792
+PHO01,Chase Field,Phoenix,1998,2012,2025,48686
+PIT08,PNC Park,Pittsburgh,2001,2012,2025,38747
+SAC01,Sutter Health Park,West Sacramento,2000,2025,2025,14014
+SAN02,Petco Park,San Diego,2004,2012,2025,40209
+SEA03,T-Mobile Park,Seattle,1999,2012,2025,47929
+SFO03,Oracle Park,San Francisco,2000,2012,2025,41915
+STL10,Busch Stadium,St. Louis,2006,2012,2025,44494
+STP01,Tropicana Field,St. Petersburg,1990,2012,2018,31042
+STP01,Tropicana Field,St. Petersburg,1990,2019,2024,25000
+TAM02,George M. Steinbrenner Field,Tampa,1996,2025,2025,11026
+TOR02,Rogers Centre,Toronto,1989,2012,2022,49282
+TOR02,Rogers Centre,Toronto,1989,2023,2025,41500
+WAS11,Nationals Park,Washington,2008,2012,2025,41339

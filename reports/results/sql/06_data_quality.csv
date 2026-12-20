@@ -1,0 +1,5 @@
+check_name,n
+duplicate game_id,0
+missing attendance (non-2020),179
+home-park games without capacity (2012+),26
+attendance > 110% of capacity,70
