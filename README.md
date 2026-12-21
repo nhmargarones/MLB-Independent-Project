@@ -63,7 +63,7 @@ tests/              leakage, duplicate, cleaning and SQL tests (pytest)
 reports/
   figures/          all charts
   results/          metrics, coefficients, posterior summaries
-docs/               design decisions, schema/ERD, Bayesian model, findings, exercises
+docs/               design decisions, schema/ERD, Bayesian model, findings
 notebooks/          walkthrough notebook
 ```
 
@@ -150,12 +150,11 @@ changes little (see `reports/results/all_model_metrics.csv`).*
   Bayesian model doesn't fully capture this ceiling; see the posterior predictive check.
 - Two test seasons, one of which had two teams in temporary parks.
 
-## Learn more
+## Documentation
 
 - [docs/findings.md](docs/findings.md): plain-English findings for a business audience
 - [docs/decisions.md](docs/decisions.md): every design choice, the alternatives, and why
 - [docs/bayesian_model.md](docs/bayesian_model.md): the model, priors, diagnostics
-- [docs/exercises.md](docs/exercises.md): extensions to build yourself
 
 ---
 

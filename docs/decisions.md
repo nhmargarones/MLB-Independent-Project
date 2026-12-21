@@ -1,7 +1,7 @@
 # Design decisions
 
-Each real choice in the project, the options considered, what was picked, and why.
-If you'd choose differently, the "how to change it" line says where.
+The main choices in the project, the options considered, what was picked, and why.
+Where a choice is easy to swap, a "how to change it" line says where.
 
 ---
 
@@ -10,10 +10,10 @@ If you'd choose differently, the "how to change it" line says where.
 | Option | Pros | Cons |
 |---|---|---|
 | **SQLite** (chosen) | One file, zero setup; anyone who clones the repo can rebuild it; Python ships with it | Single writer; fewer types; no users/permissions |
-| MySQL | "Real" server DB; you already have Workbench; closer to industry setups | Reviewers must install and configure a server to reproduce anything |
+| MySQL | Full server DB; closer to industry setups | Reviewers must install and configure a server to reproduce anything |
 | Postgres | Best SQL feature set (window functions, strict types) | Same setup cost as MySQL |
 
-**Why SQLite:** the quality bar is "someone can clone the repo and run it end to end."
+**Why SQLite:** anyone should be able to clone the repo and run it end to end.
 The data is ~35k rows, far below any limit where SQLite struggles. Everything goes
 through SQLAlchemy, so switching is a one-line change.
 
@@ -109,8 +109,8 @@ Options:
 3. Model % of capacity with a Beta likelihood (bounded by construction, but listed
    capacity is exceeded in ~6% of games, which a Beta can't represent).
 
-The main model uses option 1, and option 2 is run as a sensitivity check (see
-`docs/bayesian_model.md` for how the effects changed). Caveat: listed capacity is
+The main model uses option 1; option 2 is implemented as a sensitivity check
+(see `docs/bayesian_model.md`). Caveat: listed capacity is
 soft (standing room), so "98% of listed capacity" is only an approximate sellout
 marker.
 
