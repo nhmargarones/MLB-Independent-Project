@@ -73,7 +73,7 @@ about ±40%".
 on the right order of magnitude but loose, since many independent N(0, 0.2) effects add
 up, so a noticeable share of simulated games exceed 60k. With ~24,000 training games
 the posterior is dominated by the data, so this matters little here. Tightening game-level
-priors to N(0, 0.1) is a reasonable exercise (`docs/exercises.md` #5).
+priors to N(0, 0.1) is a possible refinement.
 
 ## Convergence
 
@@ -101,13 +101,13 @@ That's the sellout/censoring problem, and it's the clearest weakness of this mod
 P(y ≥ log(0.98 × capacity)) instead of the density at the observed value. In words:
 "we know demand was at least a sellout, not exactly a sellout."
 
-Expect it to take noticeably longer than the main model (the Student-t CDF is
-expensive to differentiate). Results land in `reports/results/bayes_*_censored.*`
+It runs noticeably slower than the main model because the Student-t CDF is
+expensive to differentiate. Outputs go to `reports/results/bayes_*_censored.*`
 and `reports/figures/13_team_win_sensitivity_censored.png`.
 
-What to look for: if the ceiling was hiding demand, the censored model should give
-larger weekend/summer effects and larger win sensitivity for frequent sellout teams
-(BOS, SF, STL, NYY, CHC) than the uncensored model.
+Hypothesis: if the ceiling is hiding demand, the censored model should show larger
+weekend/summer effects and larger win sensitivity for frequent-sellout teams
+(BOS, SF, STL, NYY, CHC). The censored results are not yet included in this repo.
 
 ## Out-of-sample performance
 
